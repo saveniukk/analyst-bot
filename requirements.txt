@@ -1,0 +1,6 @@
+pandas>=2.2
+numpy
+pydantic>=2
+python-dotenv
+python-telegram-bot>=22
+google-genai
