@@ -156,6 +156,18 @@ CSV ─> loader ─> profiler ─> cleaner ─> (merge variants) ─> cleaner �
  
 ---
  
+## Технології
+ 
+- **Мова:** Python 3.13
+- **Дані:** `pandas`, `numpy`
+- **Модель:** Google Gemini через `google-genai`; структуровані відповіді (JSON за схемою) описано класами `pydantic`
+- **Telegram:** `python-telegram-bot`
+- **Налаштування:** `python-dotenv` (ключі з `.env`)
+- **Пісочниця для коду моделі:** стандартна бібліотека Python (`ast` для перевірки коду, `subprocess` для окремого процесу з таймаутом)
+- **Тести:** `pytest`
+ 
+---
+ 
 ## Структура проєкту
  
 | Файл | Призначення |
